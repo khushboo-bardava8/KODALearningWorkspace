@@ -1,276 +1,209 @@
-KODA – One Loop for Complex Goals 🚀
+KODA – One Loop for Every Complex Goal 🚀
 
-AI-Powered Project Planning & Development Assistant
+Turn your goals into clear plans. Turn your plans into real progress.
 
-KODA is an AI-powered platform designed to help students, developers and innovators transform their ideas into structured, actionable project plans.
+KODA is designed to help people move from confusion to clarity and from planning to execution. Whether you are a student working on a project, a professional managing multiple goals, or someone trying to bring an idea to life, KODA aims to make complex tasks easier to understand, organize and accomplish.
 
-It aims to simplify the journey from Idea → Planning → Architecture → Implementation using specialized AI agents.
+Instead of struggling with scattered information, unclear next steps and unorganized workflows, KODA brings the journey together in one place.
+
+🌐 Live Website: https://logic-liver-89933976.figma.site/
 
 ---
 
-📌 1. About the Project
+🌟 Why KODA?
 
-Many students and developers have innovative ideas but struggle to convert them into working projects. They often face difficulties in selecting technologies, designing system architecture, identifying implementation steps and managing project development.
+Have you ever had a great idea but didn't know where to start?
 
-KODA aims to solve this problem by providing an intelligent project-planning assistant that guides users through different stages of project development.
-
-Instead of manually planning every stage, users can provide their project idea and receive structured guidance through a multi-agent AI workflow.
-
-🎯 2. Objectives
-
-- Convert project ideas into actionable implementation plans.
-- Automate initial project planning using AI.
-- Recommend suitable technologies and frameworks.
-- Generate structured system architecture.
-- Divide complex projects into smaller tasks.
-- Help beginners understand project development.
-- Improve productivity and reduce planning time.
-
-✨ 3. Key Features
-
-- AI-Powered Project Planning: Converts user ideas into structured project plans.
-- Multi-Agent Workflow: Uses specialized AI agents for different planning stages.
-- Architecture Recommendations: Suggests suitable technical components and technologies.
-- Task Breakdown: Divides projects into smaller implementation milestones.
-- Local AI Integration: Uses Ollama to run a language model locally.
-- Beginner-Friendly Guidance: Makes complex technical planning easier to understand.
-- Expandable Architecture: Supports the addition of new AI agents and features.
-
-🤖 4. AI Agent Architecture
-
-KODA's existing AI Project Mentor backend consists of three specialized agents.
-
-Agent 1 – Project Planner
-
-Responsibility: Understands the user's project idea and generates a structured project plan.
-
-Tasks:
-
-- Understand project requirements.
-- Identify the main problem.
-- Define project objectives.
-- Identify major modules.
-- Generate a project overview.
-
-Agent 2 – Architecture Designer
-
-Responsibility: Designs the technical architecture of the proposed project.
-
-Tasks:
-
-- Recommend programming languages.
-- Suggest frameworks and libraries.
-- Identify frontend and backend components.
-- Recommend databases and APIs.
-- Define the overall system architecture.
-
-Agent 3 – Task Planner
-
-Responsibility: Converts the project plan into an actionable implementation roadmap.
-
-Tasks:
-
-- Break projects into smaller tasks.
-- Organize implementation stages.
-- Identify task dependencies.
-- Suggest milestones.
-- Provide an execution sequence.
+Have you ever felt overwhelmed by too many tasks, resources and deadlines?
 
-Workflow
-
-       USER PROJECT IDEA
-               |
-               v
-       PROJECT PLANNER
-               |
-               v
-     ARCHITECTURE DESIGNER
-               |
-               v
-         TASK PLANNER
-               |
-               v
-     FINAL PROJECT ROADMAP
+Or struggled to keep track of your progress while working towards an important goal?
 
-🏗️ 5. System Architecture
+KODA is built around solving these everyday challenges.
 
-The proposed integrated architecture separates the frontend and AI backend.
+It focuses on simplifying complex goals into manageable steps, helping users understand what needs to be done and making their journey more organized.
 
-+-----------------------------+
-|       KODA FRONTEND         |
-|       Figma UI Design       |
-+--------------+--------------+
-               |
-               v
-+-----------------------------+
-|       FASTAPI BACKEND       |
-|    Request / Response      |
-+--------------+--------------+
-               |
-               v
-+-----------------------------+
-|     LANGCHAIN / LANGGRAPH   |
-|     Agent Orchestration     |
-+--------------+--------------+
-               |
-       +-------+-------+
-       |       |       |
-       v       v       v
-     Agent 1 Agent 2 Agent 3
-               |
-               v
-+-----------------------------+
-|       OLLAMA                 |
-|       LLAMA 3.2 3B           |
-+-----------------------------+
-               |
-               v
-+-----------------------------+
-|     GENERATED RESULTS      |
-|      KODA DASHBOARD        |
-+-----------------------------+
+KODA is not just about getting things done. It's about making it easier to know what to do next.
 
-Note: FastAPI and the integrated KODA frontend represent the planned integration architecture. The existing AI Mentor and its current interface should be distinguished from features that are still under development.
+---
 
-🛠️ 6. Technology Stack
+🎯 Who Can Benefit from KODA?
 
-Technology| Purpose
-Figma| UI/UX design
-Python| Backend development
-LangChain| LLM application development
-LangGraph| Multi-agent workflow orchestration
-Ollama| Local LLM execution
-Llama 3.2 3B| Language model
-Gradio| Existing AI prototype interface
-FastAPI| Planned frontend-backend API integration
+KODA is designed with different types of users in mind.
 
-⚙️ 7. Installation and Setup
+Users| How KODA Helps
+🎓 Students| Organize academic goals, projects and learning activities.
+💻 Developers| Structure development goals and manage project-related tasks.
+🚀 Entrepreneurs| Bring business ideas closer to execution through organized planning.
+👩‍💼 Working Professionals| Manage responsibilities and stay focused on priorities.
+💡 Idea Builders| Transform complex ideas into actionable steps.
+👥 Teams| Improve organization and coordination while working towards shared goals.
 
-Prerequisites
+---
 
-Make sure you have installed:
+💙 What Makes KODA Helpful for Its Customers?
 
-- Python 3.13
-- Ollama
-- Git
-- VS Code or Antigravity IDE
+KODA focuses on the problems users actually face and the value they can get from a more organized workflow.
 
-Step 1 – Clone the Repository
+1. Less Confusion, More Clarity
 
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd KODA
+Users can approach complex goals with a clearer understanding of what needs to happen next.
 
-Step 2 – Create a Virtual Environment
+Customer advantage: Spend less time wondering where to begin and more time making progress.
 
-python -m venv .venv
+2. Better Organization
 
-Activate the environment on Windows:
+Keep goals, plans and activities organized instead of managing everything through scattered notes and applications.
 
-.venv\Scripts\activate
+Customer advantage: A more structured experience with less unnecessary effort.
 
-Step 3 – Install Dependencies
+3. Saves Valuable Time
 
-Install the required Python libraries:
+A clear workflow helps users avoid repeatedly planning the same things or searching for their next steps.
 
-pip install langchain-ollama
-pip install langchain-community pypdf
-pip install langchain-text-splitters
-pip install langchain-huggingface sentence-transformers
-pip install langchain-chroma
-pip install langchain-classic
-pip install ddgs
-pip install requests
-pip install gradio
+Customer advantage: Use your time more efficiently and focus on meaningful work.
 
-Step 4 – Install and Run Ollama
+4. Makes Big Goals Feel Achievable
 
-Download Ollama from:
+Large tasks can feel overwhelming. Breaking them into smaller, manageable activities makes the journey easier to approach.
 
-https://ollama.com/
+Customer advantage: Work towards ambitious goals without feeling lost.
 
-Pull the required model:
+5. Supports Better Productivity
 
-ollama pull llama3.2:3b
+An organized approach makes it easier to maintain focus, track responsibilities and work consistently.
 
-Run the model:
+Customer advantage: Develop productive habits and maintain momentum.
 
-ollama run llama3.2:3b
+6. A More Connected Experience
 
-Step 5 – Start the Application
+KODA aims to bring the different parts of working towards a goal into one connected experience.
 
-Run the existing Python entry-point file:
+Customer advantage: Spend less time switching between tools and more time concentrating on results.
 
-python app.py
+---
 
-Replace "app.py" with your actual application entry-point filename if it differs.
+✨ Key Highlights
 
-If using Gradio, open the local URL displayed in the terminal.
+- User-Centred Design: Built around making the experience understandable and accessible.
+- Goal-Oriented Approach: Keeps users focused on what they want to achieve.
+- Simplified Workflows: Makes complicated activities easier to approach.
+- Productivity Focus: Encourages structured and consistent progress.
+- Versatile Use Cases: Suitable for students, professionals, developers and idea creators.
+- Modern Interface: Designed to provide a clean and engaging user experience.
 
-🔄 8. How KODA Works
+---
 
-1. The user enters a project idea.
-2. The Project Planner analyzes the idea.
-3. The Architecture Designer recommends the technical architecture and technology stack.
-4. The Task Planner creates an implementation roadmap.
-5. The final structured output is returned to the user.
-6. The user can follow the roadmap to begin implementation.
+💡 Real-Life Use Cases
 
-🌟 9. Advantages
+Here are a few examples of how KODA can add value to everyday life.
 
-- Saves time during project planning.
-- Reduces confusion for beginners.
-- Provides structured technical guidance.
-- Helps students understand system architecture.
-- Improves project organization.
-- Reduces dependency on paid external LLM APIs for core generation.
-- Supports modular and extensible development.
+Scenario 1: A College Student
 
-⚠️ 10. Current Limitations
+A student wants to participate in a hackathon but has no idea how to organize the project.
 
-- Local model performance depends on available hardware.
-- AI-generated recommendations may require human verification.
-- The local LLM may have limitations in complex reasoning.
-- Public multi-user deployment requires additional infrastructure.
-- Persistent project tracking requires database integration.
-- Frontend-backend integration must be completed and tested before the full KODA experience is available.
+With KODA, the student can approach the goal through a structured workflow, making it easier to understand the work involved and stay organized.
 
-🚀 11. Future Scope
+Benefit: Less confusion and a more manageable project journey.
 
-We plan to extend KODA with:
+Scenario 2: An Aspiring Entrepreneur
 
-- AI-powered project idea generation.
-- Code Generator Agent.
-- Debugging Agent.
-- Testing Agent.
-- Documentation Generator.
-- GitHub integration.
-- Project progress tracking.
-- Team collaboration.
-- Automated deployment guidance.
-- Project feasibility analysis.
-- Personalized learning resources.
+Someone has a business idea but struggles to convert it into an actionable plan.
 
-💡 12. Innovation
+KODA provides a goal-oriented environment to help organize the journey.
 
-KODA aims to go beyond a conventional AI chatbot by introducing a specialized multi-agent workflow.
+Benefit: Better clarity and direction when working towards an idea.
 
-Each agent focuses on a particular stage of project development, helping users move from an unstructured idea towards an actionable technical roadmap.
+Scenario 3: A Working Professional
 
-The combination of local AI execution, specialized agents and a dedicated user interface forms the foundation of the project.
+A professional has multiple responsibilities and struggles to prioritize them.
 
-👥 13. Target Audience
+KODA's goal-oriented approach helps make work more structured.
 
-- Engineering students.
-- Computer science students.
-- Hackathon participants.
-- Beginner developers.
-- AI/ML enthusiasts.
-- Individual project developers.
+Benefit: Improved organization and more focused execution.
 
-📌 14. Project Vision
+---
 
-Our vision is to transform KODA into an intelligent project-development ecosystem that assists users throughout the development lifecycle — from the first idea to architecture, implementation, testing and deployment.
+🏆 Why Choose KODA?
+
+Common Challenge| Value KODA Aims to Provide
+Not knowing where to start| A clearer starting point
+Feeling overwhelmed| Manageable steps
+Scattered information| Better organization
+Wasting time planning| More efficient workflows
+Losing focus| Goal-oriented progress
+Difficulty managing multiple responsibilities| A more structured approach
+
+Our philosophy: Complex goals shouldn't require complicated processes.
+
+---
+
+🛠️ Technology & Development
+
+KODA's public-facing experience is presented through a modern web interface.
+
+The project is being developed with a focus on:
+
+- User experience and interface design.
+- Accessible and intuitive navigation.
+- Structured workflows.
+- Scalable architecture.
+- Integration possibilities for intelligent assistance and productivity tools.
+
+Add the exact frameworks, libraries, backend technologies and APIs used in your implementation here.
+
+---
+
+🚀 Getting Started
+
+Explore KODA
+
+You can experience the current website here:
+
+👉 https://logic-liver-89933976.figma.site/
+
+Navigate into the project:
+
+Install the required dependencies according to the project's package manager and configuration.
+
+Start the development server using the command specified in your project configuration.
+
+Note: The public Figma website link is a deployed design experience, not necessarily the complete source-code repository.
+
+---
+
+🔮 Our Vision
+
+We envision a world where people don't abandon great ideas because they don't know how to execute them.
+
+KODA aims to make goal achievement more organized, understandable and accessible.
+
+We want to help students build projects, professionals accomplish responsibilities and creators turn their ideas into reality.
+
+One goal. One connected journey. One step closer to success.
+
+---
+
+🤝 Contributing
+
+We believe better solutions come from collaboration.
+
+Developers, designers and contributors interested in improving KODA are welcome to explore the project and contribute to its development.
+
+1. Fork the repository.
+2. Create a new feature branch.
+3. Make your changes.
+4. Submit a pull request with a clear description.
+
+---
+
+📩 Feedback & Support
+
+Your feedback helps us improve.
+
+If you have suggestions, ideas or encounter issues, feel free to open an issue in the GitHub repository.
+
+---
+
+Made with ❤️ to make complex goals simpler.
 
 KODA – One Loop for Complex Goals.
-
-Turning ideas into actionable projects.
