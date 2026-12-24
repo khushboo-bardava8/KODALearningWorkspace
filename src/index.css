@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --animate-enter: enter .6s ease-out both;
+  --animate-line: line .8s ease-out both;
+  --animate-drawer: drawer .25s ease-out both;
+  --animate-shimmer: shimmer 1s linear infinite;
+  @keyframes enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes line { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes drawer { from { transform: translateX(100%); } to { transform: translateX(0); } }
+  @keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+    --page: #fff;
+    --panel: #fafafa;
+    --ink: #000;
+    --muted: #71717a;
+    --line: #e4e4e7;
+  }
+
+  html[data-theme='dark'] {
+    color-scheme: dark;
+    --page: #09090b;
+    --panel: #111113;
+    --ink: #fff;
+    --muted: #a1a1aa;
+    --line: #27272a;
+  }
+
+  body { background: var(--page); color: var(--ink); }
+  button:not(:disabled), summary { cursor: pointer; }
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

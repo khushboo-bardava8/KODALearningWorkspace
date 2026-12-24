@@ -1,0 +1,11 @@
+{
+  "title": "KODA",
+  "description": "Organize study, research, projects, and interview prep with personalized plans, curated resources, practice, and progress tracking in one workspace.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
